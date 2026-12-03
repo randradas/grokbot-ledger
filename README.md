@@ -28,6 +28,9 @@ A minimal starter kit for a 5-bot setup in [Grok Bot](https://x.ai/bot). It is u
 4. Chief gives you a one-line standing rule. Paste it once into the chats of Comms, Logistics, Research and Steward. That's what makes your OK in Chief's chat count for every bot.
 5. Done. From now on, just talk to Chief.
 
+## Upgrading
+Already running an older version? Follow [UPGRADE.md](UPGRADE.md): one message to Chief, plus any version-specific steps listed there.
+
 ## What you need
 - A Grok Bot plan.
 - Connected apps for the jobs you want: Gmail, Google Calendar and Google Drive cover most of it.
@@ -43,6 +46,7 @@ A minimal starter kit for a 5-bot setup in [Grok Bot](https://x.ai/bot). It is u
 ```
 README.md      this page
 BOOTSTRAP.md   the steps Chief follows once
+UPGRADE.md     how to bring an existing team up to a new version
 PROTOCOL.md    the rules every bot saves at bootstrap
 bots/          one job text per bot
 learnings/     shared lessons, skills, scripts and usage marks
